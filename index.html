@@ -48,11 +48,24 @@
     </nav>
 
 
+    <!--icono carrito de compras-->
+    <div clas="header-carry">
+
+    <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+
+
+
+
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+    </div>
     </div>
   </header>
   
@@ -82,7 +95,7 @@
         <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
 <img
           class="media-card__media media-card__image"
-          src="img/imagenhero1.jpeg"
+          src="img/imagenhero2.png"
           alt="Foto representativa de Fleur d'Amour"
           loading="lazy">
 
@@ -105,9 +118,9 @@
           loop
           playsinline
           preload="metadata"
-          poster="img/hero.mp4"
+          poster="img/videohero.mp4"
           aria-label="Video de presentación">
-          <source src="img/hero.mp4" type="video/mp4">
+          <source src="img/videohero.mp4" type="video/mp4">
           Tu navegador no puede reproducir este video.
         </video>
 
@@ -120,8 +133,8 @@
 
         <!-- Texto que aparece sobre el panel -->
         <div class="media-card__content">
-          <p class="media-card__number"> DULCE SUAVIDAD</p>
-          <h2 class="media-card__title">HIDRATACIÓN<br>BRILLO</h2>
+          <p class="media-card__number"> FLEUR D'AMOUR</p>
+          <h2 class="media-card__title">LOOK<br>PERFECTO</h2>
           <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
         </div>
 
@@ -137,7 +150,7 @@
         <!-- Reemplaza proyectos.jpg por el nombre de tu fotografía. -->
         <img
           class="media-card__media media-card__image"
-          src="img/imagenhero2.jpeg"
+          src="img/imagenhero1.png"
           alt="Fotografía que representa mis proyectos"
           loading="lazy">
 
@@ -145,7 +158,7 @@
 
 
         <div class="media-card__content">
-          <p class="media-card__number">03 / PROYECTOS</p>
+          <p class="media-card__number">FLEUR D'AMOUR</p>
           <h2 class="media-card__title">CALIDAD<br>Y ELEGANCIA</h2>
           <a class="media-card__link" href="#contacto">Ver proyectos <span aria-hidden="true">↗</span></a>
         </div>
@@ -173,7 +186,10 @@
       </div>
 
 
-  <!--SECCIÓN PARA EL CARRITO DE COMPRAS-->
+     <!--SECCIÓN PARA EL CARRITO DE COMPRAS-->
+<div class="fleurdamour-grid" id="fleurdamour-grid"></div> 
+
+
 
 
   <!--SECCIÓN PARA LAS PROMOCIONES, OFERTAS O NOTICIAS-->
@@ -191,8 +207,41 @@
       </div>
     </section>
 
-
 </main>
+
+<!--=================IMPORTANTE: CARRO DE COMPRAS==================--> 
+<div class="cart-fleurdamour" id="cart-fleurdamour" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-fleurdamour-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-fleurdamour-body" id="cart-items"> 
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-fleurdamour-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
+
+
+
 
 <!--================= SECCIÓN FOOTER ==================--> 
 <footer class="footer-fleurdamour">

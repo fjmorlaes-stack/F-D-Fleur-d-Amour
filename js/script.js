@@ -187,3 +187,78 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+// Productos de Fleur d'Amour//
+
+const productosfleurdamour = [
+    {
+      id: 1,
+      nombre: "Éclat Skin",
+      categoria: "rostro",
+      image:"img/base.jpg",
+      etiqueta: "Base-de-maquillaje",
+      descripcion: "Carne artesanal a la parrilla, queso cheddar, lechuga fresca y salsa de la casa.",
+      precio: 239
+    },
+    {
+      id: 2,
+      nombre: "Secret Lumiére",
+      categoria: "rostro",
+      image:"img/corrector.jpg",
+      etiqueta: "Corrector",
+      descripcion: "Doble carne jugosa, tocino crujiente, cebolla caramelizada y pan brioche.",
+      precio: 185
+    }, 
+    {
+      id: 3,
+      nombre: "Rosé d´Amour",
+      categoria: "rostro",
+      image:"img/ruborcom.jpg",
+      etiqueta: "Rubor-compacto",
+      descripcion: "Salchicha americana, papita fosforito, salsa tártara, piña y queso rallado.",
+      precio: 199
+    },
+    {
+      id: 4,
+      nombre: "Voile de Soie",
+      categoria: "rostro",
+      image:"img/polvocom.jpg",
+      etiqueta: "Polvo-compacto",
+      descripcion: "Salchicha polaca, guacamole casero, pico de gallo y tocino picado.",
+      precio: 130
+    },
+    {
+      id: 5,
+      nombre: "Lumiére Dorée",
+      categoria: "rostro",
+      image:"img/iluminadorcom.jpg",
+      etiqueta: "Iluminador-compacto",
+      descripcion: "Crujientes papas doradas con sal de mar y dip de ajo rostizado.",
+      precio: 65
+    },
+    {
+      id: 6,
+      nombre: "Lévres de Cristal",
+      categoria: "labios",
+      image:"img/lipgloss.jpg",
+      etiqueta: "Lip-gloss",
+      descripcion: "Orden de 8 aros empanizados servidos con aderezo chipotle.",
+      precio: 75
+    },
+    {
+      id: 7,
+      nombre: "Limonada de Coco",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Refrescante limonada natural cremosa preparada al momento.",
+      precio: 60
+    },
+    {
+      id: 8,
+      nombre: "Malteada de Vainilla",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Helado artesanal batido con crema chantilly.",
+      precio: 85
+    }
+  ];
